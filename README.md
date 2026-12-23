@@ -4,10 +4,16 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nazmul-hasan-jewel/)
 
+## 🤖 AI / ML learning
+
+| Repository | What's inside |
+| --- | --- |
+| [**Machine Learning Fundamentals**](https://github.com/Jewel1923/machine-learning-fundamentals) | EDA, feature engineering (imputation, outliers, encoding, scaling), linear and logistic regression from scratch, scikit-learn pipelines, KNN and GridSearchCV |
+| [**Python for AI & ML**](https://github.com/Jewel1923/python-for-ai-ml) | Python fundamentals, OOP, NumPy, pandas, and data visualization with Matplotlib, Seaborn and Plotly |
+
 ## 🔭 Currently
 
-- Learning machine learning with Python. ML projects are coming to this profile next.
-- Practising Python fundamentals in [`python`](https://github.com/Jewel1923/python)
+- Continuing my AI/ML studies with Python. Independent ML projects are coming next.
 
 ## 🎓 Education
 
