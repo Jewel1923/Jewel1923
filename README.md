@@ -1,9 +1,15 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0B2545,100:134E4A&height=210&section=header&text=Nazmul%20Hasan%20Jewel&fontSize=40&fontColor=E6EDF3&fontAlignY=36&desc=Aeronautical%20Engineer%20%7C%20UAV%20and%20Aerodynamics%20%7C%20AI%20and%20ML&descAlignY=56&descSize=16">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C9A7&height=210&section=header&text=Nazmul%20Hasan%20Jewel&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Aeronautical%20Engineer%20%7C%20UAV%20and%20Aerodynamics%20%7C%20AI%20and%20ML&descAlignY=56&descSize=16">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C9A7&height=210&section=header&text=Nazmul%20Hasan%20Jewel&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Aeronautical%20Engineer%20%7C%20UAV%20and%20Aerodynamics%20%7C%20AI%20and%20ML&descAlignY=56&descSize=16" width="100%" alt="Nazmul Hasan Jewel — Aeronautical Engineer, UAV and Aerodynamics, AI and ML">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:071A2E,100:0B5566&height=210&section=header&text=Nazmul%20Hasan%20Jewel&fontSize=40&fontColor=E6EDF3&fontAlignY=36&desc=Aeronautical%20Engineer%20%7C%20UAV%20and%20Aerodynamics%20%7C%20AI%20and%20ML&descAlignY=56&descSize=16">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0B2545,100:0E7490&height=210&section=header&text=Nazmul%20Hasan%20Jewel&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Aeronautical%20Engineer%20%7C%20UAV%20and%20Aerodynamics%20%7C%20AI%20and%20ML&descAlignY=56&descSize=16">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2545,100:0E7490&height=210&section=header&text=Nazmul%20Hasan%20Jewel&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Aeronautical%20Engineer%20%7C%20UAV%20and%20Aerodynamics%20%7C%20AI%20and%20ML&descAlignY=56&descSize=16" width="100%" alt="Nazmul Hasan Jewel — Aeronautical Engineer, UAV and Aerodynamics, AI and ML">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=500&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=620&height=45&lines=Aeronautical+Engineer;UAV+design+and+aerodynamics;Machine+learning+for+engineering+data">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=500&size=22&duration=3000&pause=800&color=0E7490&center=true&vCenter=true&width=620&height=45&lines=Aeronautical+Engineer;UAV+design+and+aerodynamics;Machine+learning+for+engineering+data">
+  <img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=500&size=22&duration=3000&pause=800&color=0E7490&center=true&vCenter=true&width=620&height=45&lines=Aeronautical+Engineer;UAV+design+and+aerodynamics;Machine+learning+for+engineering+data" alt="Aeronautical Engineer — UAV design and aerodynamics — Machine learning for engineering data">
 </picture>
 
 ### Contents
@@ -25,7 +31,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:00C9A7&height=3&section=header" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
 
 <a id="about"></a>
 
@@ -43,7 +49,7 @@ tools:     Python · MATLAB · Ansys Fluent · SolidWorks
 based in:  Dhaka, Bangladesh
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:00C9A7&height=3&section=header" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
 
 <a id="technical-stack"></a>
 
@@ -100,7 +106,7 @@ Wind-tunnel testing · mechanical testing (tensile, flexural, hardness, impact) 
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:00C9A7&height=3&section=header" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
 
 <a id="ai-and-machine-learning"></a>
 
@@ -125,7 +131,7 @@ Current focus. Both repositories are worked notebooks, not tutorials copied over
 
 > **Next:** independent machine-learning projects applying these methods to engineering data.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:00C9A7&height=3&section=header" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
 
 <a id="research"></a>
 
@@ -149,7 +155,7 @@ Effect of nanoparticles (ZnO₂, SiC, Al₂O₃, activated carbon) on the mechan
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:00C9A7&height=3&section=header" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
 
 <a id="projects"></a>
 
@@ -186,7 +192,7 @@ Built in 2021 during the Programming Hero course. Kept as a record of where the 
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:00C9A7&height=3&section=header" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
 
 <a id="education-and-recognition"></a>
 
@@ -205,7 +211,7 @@ Built in 2021 during the Programming Hero course. Kept as a record of where the 
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:00C9A7&height=3&section=header" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
 
 <a id="activity"></a>
 
@@ -221,7 +227,7 @@ Built in 2021 during the Programming Hero course. Kept as a record of where the 
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:00C9A7&height=3&section=header" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
 
 <a id="contact"></a>
 
@@ -234,9 +240,9 @@ Open to collaboration on **UAV and aerodynamics work**, and on **machine learnin
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nazmul-hasan-jewel/)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:134E4A,100:0B2545&height=120&section=footer">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,100:0A66C2&height=120&section=footer">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,100:0A66C2&height=120&section=footer" width="100%" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0B5566,100:071A2E&height=120&section=footer">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0E7490,100:0B2545&height=120&section=footer">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7490,100:0B2545&height=120&section=footer" width="100%" alt="">
 </picture>
 
 </div>
