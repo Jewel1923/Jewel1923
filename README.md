@@ -1,149 +1,242 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C9A7&height=200&section=header&text=Nazmul%20Hasan%20Jewel&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Aeronautical%20Engineer%20%7C%20AI%20and%20ML%20Learner&descAlignY=55&descSize=18" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0B2545,100:134E4A&height=210&section=header&text=Nazmul%20Hasan%20Jewel&fontSize=40&fontColor=E6EDF3&fontAlignY=36&desc=Aeronautical%20Engineer%20%7C%20UAV%20and%20Aerodynamics%20%7C%20AI%20and%20ML&descAlignY=56&descSize=16">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C9A7&height=210&section=header&text=Nazmul%20Hasan%20Jewel&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Aeronautical%20Engineer%20%7C%20UAV%20and%20Aerodynamics%20%7C%20AI%20and%20ML&descAlignY=56&descSize=16">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C9A7&height=210&section=header&text=Nazmul%20Hasan%20Jewel&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Aeronautical%20Engineer%20%7C%20UAV%20and%20Aerodynamics%20%7C%20AI%20and%20ML&descAlignY=56&descSize=16" width="100%" alt="Nazmul Hasan Jewel — Aeronautical Engineer, UAV and Aerodynamics, AI and ML">
+</picture>
 
-<a href="https://www.linkedin.com/in/nazmul-hasan-jewel/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=Jewel1923&style=for-the-badge&color=0A66C2" alt="Profile views" />
-<img src="https://img.shields.io/badge/Dhaka-Bangladesh-00C9A7?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+### Contents
+
+[![About](https://img.shields.io/badge/About-0A66C2?style=for-the-badge)](#about)
+[![Stack](https://img.shields.io/badge/Stack-00838F?style=for-the-badge)](#technical-stack)
+[![AI and ML](https://img.shields.io/badge/AI_and_ML-00695C?style=for-the-badge)](#ai-and-machine-learning)
+[![Research](https://img.shields.io/badge/Research-37474F?style=for-the-badge)](#research)
+[![Projects](https://img.shields.io/badge/Projects-455A64?style=for-the-badge)](#projects)
+[![Education](https://img.shields.io/badge/Education-5D4037?style=for-the-badge)](#education-and-recognition)
+[![Contact](https://img.shields.io/badge/Contact-0A66C2?style=for-the-badge)](#contact)
+
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nazmul-hasan-jewel/)
+![Location](https://img.shields.io/badge/Dhaka,_Bangladesh-00838F?style=flat-square&logo=googlemaps&logoColor=white)
+![Focus](https://img.shields.io/badge/Focus-Machine_Learning-00695C?style=flat-square&logo=scikitlearn&logoColor=white)
+![Profile views](https://komarev.com/ghpvc/?username=Jewel1923&style=flat-square&color=37474F&label=Profile+views)
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:00C9A7&height=3&section=header" width="100%" alt="">
 
-## 👋 About me
+<a id="about"></a>
 
-**Aeronautical Engineer** from the Military Institute of Science & Technology (MIST), Bangladesh, with hands-on experience in **UAV design, aerodynamics and composite-materials research**.
+## About
 
-- 🛩️ I design things that fly — and analyse why they do
-- 🐍 I write code in **Python** and **MATLAB**, and build for the web
-- 🤖 Currently going deep on **AI / Machine Learning**
-- 🎯 Next up: independent ML projects
+I am an **aeronautical engineer** trained at the Military Institute of Science & Technology (MIST), Dhaka, with applied experience in **UAV design, aerodynamics and composite-materials research**. My undergraduate work centred on recovering a crashed fixed-wing target drone — redesigning it for stability and seeing it fly again.
 
----
+I now work in **Python and MATLAB**, and I am building toward **machine learning for engineering problems**, particularly prognostics and remaining-useful-life estimation.
 
-## 🛠️ Tech stack
+```yaml
+role:      Aeronautical Engineer
+domain:    UAV design · aerodynamics · composite materials
+building:  machine learning for engineering prognostics
+tools:     Python · MATLAB · Ansys Fluent · SolidWorks
+based in:  Dhaka, Bangladesh
+```
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:00C9A7&height=3&section=header" width="100%" alt="">
+
+<a id="technical-stack"></a>
+
+## Technical stack
 
 <div align="center">
 
-**Languages**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,matlab,c,cpp,js,html,css&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,matlab,c,cpp,js,html,css&theme=light">
+  <img src="https://skillicons.dev/icons?i=python,matlab,c,cpp,js,html,css&theme=light" alt="Python, MATLAB, C, C++, JavaScript, HTML, CSS">
+</picture>
 
-<img src="https://skillicons.dev/icons?i=python,matlab,c,cpp,js,html,css&theme=dark" alt="Languages" />
-
-**Data & ML**
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib" />
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn" />
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
-
-**Engineering software**
-
-<img src="https://img.shields.io/badge/Ansys%20Fluent-FFB71B?style=for-the-badge&logo=ansys&logoColor=black" alt="Ansys Fluent" />
-<img src="https://img.shields.io/badge/SolidWorks-E31E24?style=for-the-badge&logo=dassaultsystemes&logoColor=white" alt="SolidWorks" />
-<img src="https://img.shields.io/badge/XFLR5-1E88E5?style=for-the-badge&logo=airplayaudio&logoColor=white" alt="XFLR5" />
-<img src="https://img.shields.io/badge/OriginPro-00A99D?style=for-the-badge&logo=origin&logoColor=white" alt="OriginPro" />
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,arduino&theme=dark" alt="Tools" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,arduino&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,vscode,arduino&theme=light">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,arduino&theme=light" alt="Git, GitHub, VS Code, Arduino">
+</picture>
 
 </div>
 
----
+<details>
+<summary><b>Data and machine learning libraries</b></summary>
 
-## 🤖 AI / ML learning
+<br>
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+
+</details>
+
+<details>
+<summary><b>Engineering and simulation software</b></summary>
+
+<br>
+
+![Ansys Fluent](https://img.shields.io/badge/Ansys_Fluent-FFB71B?style=flat-square&logo=ansys&logoColor=black)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-E31E24?style=flat-square&logo=dassaultsystemes&logoColor=white)
+![XFLR5](https://img.shields.io/badge/XFLR5-1E88E5?style=flat-square&logo=airplayaudio&logoColor=white)
+![OriginPro](https://img.shields.io/badge/OriginPro-00A99D?style=flat-square&logo=origin&logoColor=white)
+
+</details>
+
+<details>
+<summary><b>Laboratory and manufacturing</b></summary>
+
+<br>
+
+Wind-tunnel testing · mechanical testing (tensile, flexural, hardness, impact) · scanning electron microscopy · CNC milling · laser cutting · additive manufacturing
+
+</details>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:00C9A7&height=3&section=header" width="100%" alt="">
+
+<a id="ai-and-machine-learning"></a>
+
+## AI and machine learning
+
+Current focus. Both repositories are worked notebooks, not tutorials copied over.
 
 <table>
-<tr><th>Repository</th><th>What's inside</th></tr>
 <tr>
-<td><a href="https://github.com/Jewel1923/machine-learning-fundamentals"><b>Machine Learning Fundamentals</b></a></td>
-<td>EDA, feature engineering (imputation, outliers, encoding, scaling), linear and logistic regression from scratch, scikit-learn pipelines, KNN and GridSearchCV</td>
+<th align="left">Repository</th>
+<th align="left">Contents</th>
 </tr>
 <tr>
-<td><a href="https://github.com/Jewel1923/python-for-ai-ml"><b>Python for AI &amp; ML</b></a></td>
-<td>Python fundamentals, OOP, NumPy, pandas, and data visualization with Matplotlib, Seaborn and Plotly</td>
+<td valign="top"><a href="https://github.com/Jewel1923/machine-learning-fundamentals"><b>machine&#8209;learning&#8209;fundamentals</b></a></td>
+<td>Exploratory data analysis · feature engineering (imputation, outliers, encoding, scaling) · linear and logistic regression implemented from scratch · scikit&#8209;learn pipelines · KNN and GridSearchCV</td>
+</tr>
+<tr>
+<td valign="top"><a href="https://github.com/Jewel1923/python-for-ai-ml"><b>python&#8209;for&#8209;ai&#8209;ml</b></a></td>
+<td>Python fundamentals and OOP · NumPy · pandas · data visualisation with Matplotlib, Seaborn and Plotly</td>
 </tr>
 </table>
 
-> 🔭 **Currently:** continuing my AI/ML studies with Python. Independent ML projects are coming next.
+> **Next:** independent machine-learning projects applying these methods to engineering data.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:00C9A7&height=3&section=header" width="100%" alt="">
 
-## 📊 GitHub stats
+<a id="research"></a>
 
-<div align="center">
+## Research
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Jewel1923&theme=tokyonight&hide_border=true&disable_animations=true" alt="Contribution streak" />
+<details open>
+<summary><b>Undergraduate thesis — fixed-wing target drone (2022–23)</b></summary>
 
-</div>
+<br>
 
----
+Stability and performance analysis of a fixed-wing target drone (UAV) for air-defence systems. The aircraft had been lost in a test flight. We analysed the failure, modified and optimised the design, and it flew successfully in **February 2023**.
 
-## 🎓 Education
+</details>
 
-<table>
-<tr>
-<td><b>B.Sc. in Aeronautical Engineering</b> (Aerospace major)</td>
-</tr>
-<tr>
-<td>Military Institute of Science &amp; Technology, Dhaka · 2019–2023 · <b>CGPA 3.57 / 4.00</b></td>
-</tr>
-</table>
+<details>
+<summary><b>Research volunteer — nanoparticle-reinforced composites (2023–24)</b></summary>
 
----
+<br>
 
-## 🔬 Research
+Effect of nanoparticles (ZnO₂, SiC, Al₂O₃, activated carbon) on the mechanical properties of carbon- and Kevlar-fibre reinforced polymer composites. Tensile, flexural, hardness and impact testing, with SEM analysis of fracture surfaces.
 
-🛩️ **Undergraduate thesis (2022–23)** — Stability and performance analysis of a fixed-wing target drone (UAV) for air-defence systems.
-The drone had crashed in a test flight. We modified and optimised its design, and it flew successfully in **February 2023**.
+</details>
 
-🧪 **Research volunteer (2023–24)** — Effect of nanoparticles (ZnO₂, SiC, Al₂O₃, activated carbon) on the mechanical properties of carbon- and Kevlar-fibre reinforced polymer composites.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:00C9A7&height=3&section=header" width="100%" alt="">
 
----
+<a id="projects"></a>
 
-## 🚀 Engineering projects
+## Projects
 
-| | Project | Year |
-| :---: | --- | :---: |
-| 🛩️ | **Fixed-wing glider (UAV)** — conceptual, preliminary and detailed design, and fabrication | 2022 |
-| ✈️ | **RC plane** — foam airframe with servos and brushless motors, flown successfully | 2021 |
-| 🤖 | **Line-follower robot** — Arduino UNO with obstacle detection · 🏆 *Champion, LFR Design Competition, Robolution 2019* | 2019 |
-| 🚁 | **Agricultural drone** — quadcopter on APM 2.8 for low-cost seed sowing | 2017 |
+<details open>
+<summary><b>Engineering</b></summary>
 
----
+<br>
 
-## 🌐 Web projects
-
-| Project | What it is | Live |
+| Project | Description | Year |
 | --- | --- | :---: |
-| [**Developer Portfolio**](https://github.com/Jewel1923/developer-portfolio) | Personal portfolio site | [🔗 View](https://jewel1923.github.io/developer-portfolio/) |
-| [**Responsive Football**](https://github.com/Jewel1923/responsive-football-jewel) | Responsive gallery of top players | [🔗 View](https://jewel1923.github.io/responsive-football-jewel/) |
-| [**Food Network**](https://github.com/Jewel1923/food-network) | Recipe blog landing page | [🔗 View](https://jewel1923.github.io/food-network/) |
-| [**Panda Commerce**](https://github.com/Jewel1923/panda-commerce-bootstrap) | Bootstrap e-commerce landing page | — |
-| [**Leader Board**](https://github.com/Jewel1923/leader-board-css3) | CSS3 layout of players, blogs and courses | [🔗 View](https://jewel1923.github.io/leader-board-css3/) |
+| **Fixed-wing glider (UAV)** | Conceptual, preliminary and detailed design, and fabrication | 2022 |
+| **RC plane** | Foam airframe with servos and brushless motors; flown successfully | 2021 |
+| **Line-follower robot** | Arduino UNO with obstacle detection — **Champion**, LFR Design Competition, Robolution 2019 | 2019 |
+| **Agricultural drone** | Quadcopter on APM 2.8 for low-cost seed sowing | 2017 |
 
----
+</details>
 
-## 🏅 Leadership and awards
+<details>
+<summary><b>Web</b></summary>
 
-- 🎤 **Vice President**, MIST Aeronautics & Astronautics Club — organised 10+ sessions with speakers from NASA, SpaceX, Boeing and Bangabandhu Satellite Station
-- 🧑‍🎓 **Department Representative**, Aeronautical Engineering, MIST (2022–23)
-- 🥈 **2nd place**, Divisional Science Olympiad 2016 (Bangladesh Academy of Sciences)
+<br>
 
----
+| Repository | Description | Live |
+| --- | --- | :---: |
+| [developer-portfolio](https://github.com/Jewel1923/developer-portfolio) | Personal portfolio site | [View](https://jewel1923.github.io/developer-portfolio/) |
+| [responsive-football-jewel](https://github.com/Jewel1923/responsive-football-jewel) | Responsive gallery of top players | [View](https://jewel1923.github.io/responsive-football-jewel/) |
+| [food-network](https://github.com/Jewel1923/food-network) | Recipe blog landing page | [View](https://jewel1923.github.io/food-network/) |
+| [leader-board-css3](https://github.com/Jewel1923/leader-board-css3) | CSS3 layout of players, blogs and courses | [View](https://jewel1923.github.io/leader-board-css3/) |
+| [panda-commerce-bootstrap](https://github.com/Jewel1923/panda-commerce-bootstrap) | Bootstrap e-commerce landing page | — |
+
+Built in 2021 during the Programming Hero course. Kept as a record of where the coding started.
+
+</details>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:00C9A7&height=3&section=header" width="100%" alt="">
+
+<a id="education-and-recognition"></a>
+
+## Education and recognition
+
+**B.Sc. in Aeronautical Engineering** (Aerospace major) — Military Institute of Science & Technology, Dhaka · 2019–2023 · CGPA **3.57 / 4.00**
+
+<details>
+<summary><b>Leadership and awards</b></summary>
+
+<br>
+
+- **Vice President**, MIST Aeronautics & Astronautics Club — organised 10+ sessions with speakers from NASA, SpaceX, Boeing and Bangabandhu Satellite Station
+- **Department Representative**, Aeronautical Engineering, MIST (2022–23)
+- **2nd place**, Divisional Science Olympiad 2016, Bangladesh Academy of Sciences
+
+</details>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:00C9A7&height=3&section=header" width="100%" alt="">
+
+<a id="activity"></a>
+
+## Activity
 
 <div align="center">
 
-### 💬 Let's connect
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Jewel1923&theme=tokyonight&hide_border=true&disable_animations=true">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Jewel1923&theme=default&hide_border=true&disable_animations=true">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jewel1923&theme=default&hide_border=true&disable_animations=true" alt="Contribution activity">
+</picture>
 
-<a href="https://www.linkedin.com/in/nazmul-hasan-jewel/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,100:0A66C2&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:00C9A7&height=3&section=header" width="100%" alt="">
+
+<a id="contact"></a>
+
+## Contact
+
+<div align="center">
+
+Open to collaboration on **UAV and aerodynamics work**, and on **machine learning applied to engineering data**.
+
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nazmul-hasan-jewel/)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:134E4A,100:0B2545&height=120&section=footer">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,100:0A66C2&height=120&section=footer">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9A7,100:0A66C2&height=120&section=footer" width="100%" alt="">
+</picture>
 
 </div>
