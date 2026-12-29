@@ -58,9 +58,9 @@ based in:  Dhaka, Bangladesh
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,matlab,c,cpp,js,html,css&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,matlab,c,cpp,js,html,css&theme=light">
-  <img src="https://skillicons.dev/icons?i=python,matlab,c,cpp,js,html,css&theme=light" alt="Python, MATLAB, C, C++, JavaScript, HTML, CSS">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,matlab,c,cpp,js,react,html,css,bootstrap&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,matlab,c,cpp,js,react,html,css,bootstrap&theme=light">
+  <img src="https://skillicons.dev/icons?i=python,matlab,c,cpp,js,react,html,css,bootstrap&theme=light" alt="Python, MATLAB, C, C++, JavaScript, React, HTML, CSS, Bootstrap">
 </picture>
 
 <picture>
@@ -176,7 +176,21 @@ Effect of nanoparticles (ZnO₂, SiC, Al₂O₃, activated carbon) on the mechan
 </details>
 
 <details>
-<summary><b>Web</b></summary>
+<summary><b>Web — JavaScript and React</b></summary>
+
+<br>
+
+| Repository | Description | Live |
+| --- | --- | :---: |
+| [react-course-portal](https://github.com/Jewel1923/react-course-portal) | Course catalogue in React — client-side routing, hooks, data loaded at runtime | [View](https://educational-website-jewel.netlify.app) |
+| [react-developer-hiring](https://github.com/Jewel1923/react-developer-hiring) | Developer-hiring interface in React, with a hiring cart held in component state | [View](https://developer-hiring-company.netlify.app) |
+| [book-archive](https://github.com/Jewel1923/book-archive) | Book search built on the Open Library API, rendered dynamically | [View](https://jewel1923.github.io/book-archive/) |
+| [clothing-store](https://github.com/Jewel1923/clothing-store) | Storefront with a working cart, in vanilla JavaScript | [View](https://jewel1923.github.io/clothing-store/) |
+
+</details>
+
+<details>
+<summary><b>Web — HTML and CSS</b></summary>
 
 <br>
 
@@ -188,9 +202,9 @@ Effect of nanoparticles (ZnO₂, SiC, Al₂O₃, activated carbon) on the mechan
 | [leader-board-css3](https://github.com/Jewel1923/leader-board-css3) | CSS3 layout of players, blogs and courses | [View](https://jewel1923.github.io/leader-board-css3/) |
 | [panda-commerce-bootstrap](https://github.com/Jewel1923/panda-commerce-bootstrap) | Bootstrap e-commerce landing page | [View](https://jewel1923.github.io/panda-commerce-bootstrap/) |
 
-Built in 2021 during the Programming Hero course. Kept as a record of where the coding started.
-
 </details>
+
+Built in 2021 during the Programming Hero course. Kept as a record of where the coding started.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
 
