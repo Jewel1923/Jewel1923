@@ -20,6 +20,7 @@
 [![Research](https://img.shields.io/badge/Research-37474F?style=for-the-badge)](#research)
 [![Projects](https://img.shields.io/badge/Projects-455A64?style=for-the-badge)](#projects)
 [![Education](https://img.shields.io/badge/Education-5D4037?style=for-the-badge)](#education-and-recognition)
+[![Activity](https://img.shields.io/badge/Activity-4527A0?style=for-the-badge)](#activity)
 [![Contact](https://img.shields.io/badge/Contact-0A66C2?style=for-the-badge)](#contact)
 
 <br>
@@ -31,11 +32,9 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
-
 <a id="about"></a>
 
-## About
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0A66C2&height=52&section=header&text=About&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" alt="About">
 
 I am an **aeronautical engineer**. I studied at the Military Institute of Science & Technology (MIST) in Dhaka, and I have worked on **UAV design, aerodynamics and composite materials**.
 
@@ -51,11 +50,9 @@ tools:     Python · MATLAB · Ansys Fluent · SolidWorks
 based in:  Dhaka, Bangladesh
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
-
 <a id="technical-stack"></a>
 
-## Technical stack
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:073B4C,100:00838F&height=52&section=header&text=Technical%20Stack&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" alt="Technical stack">
 
 <div align="center">
 
@@ -73,10 +70,7 @@ based in:  Dhaka, Bangladesh
 
 </div>
 
-<details>
-<summary><b>Data and machine learning libraries</b></summary>
-
-<br>
+![Data and machine learning libraries](https://img.shields.io/badge/Data_and_machine_learning_libraries-00838F?style=flat-square)
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -85,34 +79,20 @@ based in:  Dhaka, Bangladesh
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 
-</details>
-
-<details>
-<summary><b>Engineering and simulation software</b></summary>
-
-<br>
+![Engineering and simulation software](https://img.shields.io/badge/Engineering_and_simulation_software-00838F?style=flat-square)
 
 ![Ansys Fluent](https://img.shields.io/badge/Ansys_Fluent-FFB71B?style=flat-square&logo=ansys&logoColor=black)
 ![SolidWorks](https://img.shields.io/badge/SolidWorks-E31E24?style=flat-square&logo=dassaultsystemes&logoColor=white)
 ![XFLR5](https://img.shields.io/badge/XFLR5-1E88E5?style=flat-square&logo=airplayaudio&logoColor=white)
 ![OriginPro](https://img.shields.io/badge/OriginPro-00A99D?style=flat-square&logo=origin&logoColor=white)
 
-</details>
-
-<details>
-<summary><b>Laboratory and manufacturing</b></summary>
-
-<br>
+![Laboratory and manufacturing](https://img.shields.io/badge/Laboratory_and_manufacturing-00838F?style=flat-square)
 
 Wind-tunnel testing · mechanical testing (tensile, flexural, hardness, impact) · scanning electron microscopy · CNC milling · laser cutting · additive manufacturing
 
-</details>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
-
 <a id="ai-and-machine-learning"></a>
 
-## AI and machine learning
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:04332C,100:00695C&height=52&section=header&text=AI%20and%20Machine%20Learning&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" alt="AI and machine learning">
 
 This is what I am working on now. I wrote and ran the notebooks in both repositories myself.
 
@@ -133,7 +113,7 @@ This is what I am working on now. I wrote and ran the notebooks in both reposito
 
 > **Next:** my own machine learning projects using engineering data.
 
-### Research interests
+![Research interests](https://img.shields.io/badge/Research_interests-00695C?style=flat-square)
 
 Where I want to take this work, bringing machine learning together with aerospace engineering and precision manufacturing:
 
@@ -146,40 +126,25 @@ Where I want to take this work, bringing machine learning together with aerospac
 - **Structural health monitoring** of composite aerospace structures
 - **Precision engineering** and sustainable manufacturing
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
-
 <a id="research"></a>
 
-## Research
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1C2529,100:37474F&height=52&section=header&text=Research&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" alt="Research">
 
-<details open>
-<summary><b>Undergraduate thesis: fixed-wing target drone (2022-23)</b></summary>
+![Undergraduate thesis](https://img.shields.io/badge/Undergraduate_thesis-37474F?style=flat-square)
+![2022 to 2023](https://img.shields.io/badge/2022_to_2023-6B7B85?style=flat-square)
 
-<br>
+**Fixed-wing target drone.** Stability and performance analysis of a fixed-wing target drone (UAV) for air-defence systems. The aircraft had been lost in a test flight. We studied the failure, changed the design, and it flew successfully in **February 2023**.
 
-Stability and performance analysis of a fixed-wing target drone (UAV) for air-defence systems. The aircraft had been lost in a test flight. We studied the failure, changed the design, and it flew successfully in **February 2023**.
+![Research volunteer](https://img.shields.io/badge/Research_volunteer-37474F?style=flat-square)
+![2023 to 2024](https://img.shields.io/badge/2023_to_2024-6B7B85?style=flat-square)
 
-</details>
-
-<details>
-<summary><b>Research volunteer: nanoparticle-reinforced composites (2023-24)</b></summary>
-
-<br>
-
-Effect of nanoparticles (ZnO₂, SiC, Al₂O₃, activated carbon) on the mechanical properties of carbon- and Kevlar-fibre reinforced polymer composites. Tensile, flexural, hardness and impact testing, with SEM analysis of fracture surfaces.
-
-</details>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
+**Nanoparticle-reinforced composites.** Effect of nanoparticles (ZnO₂, SiC, Al₂O₃, activated carbon) on the mechanical properties of carbon- and Kevlar-fibre reinforced polymer composites. Tensile, flexural, hardness and impact testing, with SEM analysis of fracture surfaces.
 
 <a id="projects"></a>
 
-## Projects
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22313A,100:455A64&height=52&section=header&text=Projects&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" alt="Projects">
 
-<details open>
-<summary><b>Engineering</b></summary>
-
-<br>
+![Engineering](https://img.shields.io/badge/Engineering-455A64?style=flat-square)
 
 | Project | Description | Year |
 | --- | --- | :---: |
@@ -188,12 +153,7 @@ Effect of nanoparticles (ZnO₂, SiC, Al₂O₃, activated carbon) on the mechan
 | **Line-follower robot** | Arduino UNO with obstacle detection. **Champion**, LFR Design Competition, Robolution 2019 | 2019 |
 | **Agricultural drone** | Quadcopter on APM 2.8 for low-cost seed sowing | 2017 |
 
-</details>
-
-<details>
-<summary><b>Web: JavaScript and React</b></summary>
-
-<br>
+![Web, JavaScript and React](https://img.shields.io/badge/Web:_JavaScript_and_React-455A64?style=flat-square)
 
 | Repository | Description | Live |
 | --- | --- | :---: |
@@ -202,12 +162,7 @@ Effect of nanoparticles (ZnO₂, SiC, Al₂O₃, activated carbon) on the mechan
 | [book-archive](https://github.com/Jewel1923/book-archive) | Book search using the Open Library API | [View](https://jewel1923.github.io/book-archive/) |
 | [clothing-store](https://github.com/Jewel1923/clothing-store) | Storefront with a working cart, in plain JavaScript | [View](https://jewel1923.github.io/clothing-store/) |
 
-</details>
-
-<details>
-<summary><b>Web: HTML and CSS</b></summary>
-
-<br>
+![Web, HTML and CSS](https://img.shields.io/badge/Web:_HTML_and_CSS-455A64?style=flat-square)
 
 | Repository | Description | Live |
 | --- | --- | :---: |
@@ -217,34 +172,26 @@ Effect of nanoparticles (ZnO₂, SiC, Al₂O₃, activated carbon) on the mechan
 | [leader-board-css3](https://github.com/Jewel1923/leader-board-css3) | CSS3 layout of players, blogs and courses | [View](https://jewel1923.github.io/leader-board-css3/) |
 | [panda-commerce-bootstrap](https://github.com/Jewel1923/panda-commerce-bootstrap) | Bootstrap e-commerce landing page | [View](https://jewel1923.github.io/panda-commerce-bootstrap/) |
 
-</details>
-
 Built in 2021 during the Programming Hero course.
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
 
 <a id="education-and-recognition"></a>
 
-## Education and recognition
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E201B,100:5D4037&height=52&section=header&text=Education%20and%20Recognition&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" alt="Education and recognition">
 
-**B.Sc. in Aeronautical Engineering** (Aerospace major), Military Institute of Science & Technology, Dhaka. 2019 to 2023. CGPA **3.57 / 4.00**
+![B.Sc. Aeronautical Engineering](https://img.shields.io/badge/B.Sc._Aeronautical_Engineering-5D4037?style=flat-square)
+![CGPA 3.57 of 4.00](https://img.shields.io/badge/CGPA-3.57_%2F_4.00-8D6E63?style=flat-square)
 
-<details>
-<summary><b>Leadership and awards</b></summary>
+**B.Sc. in Aeronautical Engineering** (Aerospace major), Military Institute of Science & Technology, Dhaka. 2019 to 2023.
 
-<br>
+![Leadership and awards](https://img.shields.io/badge/Leadership_and_awards-5D4037?style=flat-square)
 
 - **Vice President**, MIST Aeronautics & Astronautics Club. Organised 10+ sessions with speakers from NASA, SpaceX, Boeing and Bangabandhu Satellite Station
 - **Department Representative**, Aeronautical Engineering, MIST (2022-23)
 - **2nd place**, Divisional Science Olympiad 2016, Bangladesh Academy of Sciences
 
-</details>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
-
 <a id="activity"></a>
 
-## Activity
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F1147,100:4527A0&height=52&section=header&text=Activity&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" alt="Activity">
 
 <div align="center">
 
@@ -256,11 +203,9 @@ Built in 2021 during the Programming Hero course.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
-
 <a id="contact"></a>
 
-## Contact
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0A66C2&height=52&section=header&text=Contact&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" alt="Contact">
 
 <div align="center">
 
