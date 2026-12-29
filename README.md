@@ -133,6 +133,19 @@ This is what I am working on now. I wrote and ran the notebooks in both reposito
 
 > **Next:** my own machine learning projects using engineering data.
 
+### Research interests
+
+Where I want to take this work, bringing machine learning together with aerospace engineering and precision manufacturing:
+
+- **Prognostics and health management**, remaining useful life estimation, degradation modelling
+- **Tool condition monitoring** and tool wear prediction in drilling and milling
+- **Sensor signal analysis**, using spindle current, vibration and cutting force as condition indicators
+- **Machining of aerospace alloys**, including nickel superalloys such as Inconel 718, titanium and fibre-reinforced composites
+- **Predictive maintenance** for aircraft and UAV systems
+- **Data-driven surrogate models** for aerodynamic and structural prediction
+- **Structural health monitoring** of composite aerospace structures
+- **Precision engineering** and sustainable manufacturing
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
 
 <a id="research"></a>
