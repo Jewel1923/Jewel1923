@@ -180,7 +180,7 @@ Effect of nanoparticles (ZnO₂, SiC, Al₂O₃, activated carbon) on the mechan
 | [responsive-football-jewel](https://github.com/Jewel1923/responsive-football-jewel) | Responsive gallery of top players | [View](https://jewel1923.github.io/responsive-football-jewel/) |
 | [food-network](https://github.com/Jewel1923/food-network) | Recipe blog landing page | [View](https://jewel1923.github.io/food-network/) |
 | [leader-board-css3](https://github.com/Jewel1923/leader-board-css3) | CSS3 layout of players, blogs and courses | [View](https://jewel1923.github.io/leader-board-css3/) |
-| [panda-commerce-bootstrap](https://github.com/Jewel1923/panda-commerce-bootstrap) | Bootstrap e-commerce landing page | — |
+| [panda-commerce-bootstrap](https://github.com/Jewel1923/panda-commerce-bootstrap) | Bootstrap e-commerce landing page | [View](https://jewel1923.github.io/panda-commerce-bootstrap/) |
 
 Built in 2021 during the Programming Hero course. Kept as a record of where the coding started.
 
