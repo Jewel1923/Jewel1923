@@ -3,13 +3,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:071A2E,100:0B5566&height=210&section=header&text=Nazmul%20Hasan%20Jewel&fontSize=40&fontColor=E6EDF3&fontAlignY=36&desc=Aeronautical%20Engineer%20%7C%20UAV%20and%20Aerodynamics%20%7C%20AI%20and%20ML&descAlignY=56&descSize=16">
   <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0B2545,100:0E7490&height=210&section=header&text=Nazmul%20Hasan%20Jewel&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Aeronautical%20Engineer%20%7C%20UAV%20and%20Aerodynamics%20%7C%20AI%20and%20ML&descAlignY=56&descSize=16">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2545,100:0E7490&height=210&section=header&text=Nazmul%20Hasan%20Jewel&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Aeronautical%20Engineer%20%7C%20UAV%20and%20Aerodynamics%20%7C%20AI%20and%20ML&descAlignY=56&descSize=16" width="100%" alt="Nazmul Hasan Jewel — Aeronautical Engineer, UAV and Aerodynamics, AI and ML">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2545,100:0E7490&height=210&section=header&text=Nazmul%20Hasan%20Jewel&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Aeronautical%20Engineer%20%7C%20UAV%20and%20Aerodynamics%20%7C%20AI%20and%20ML&descAlignY=56&descSize=16" width="100%" alt="Nazmul Hasan Jewel, Aeronautical Engineer, UAV and Aerodynamics, AI and ML">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=500&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=620&height=45&lines=Aeronautical+Engineer;UAV+design+and+aerodynamics;Machine+learning+for+engineering+data">
   <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=500&size=22&duration=3000&pause=800&color=0E7490&center=true&vCenter=true&width=620&height=45&lines=Aeronautical+Engineer;UAV+design+and+aerodynamics;Machine+learning+for+engineering+data">
-  <img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=500&size=22&duration=3000&pause=800&color=0E7490&center=true&vCenter=true&width=620&height=45&lines=Aeronautical+Engineer;UAV+design+and+aerodynamics;Machine+learning+for+engineering+data" alt="Aeronautical Engineer — UAV design and aerodynamics — Machine learning for engineering data">
+  <img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=500&size=22&duration=3000&pause=800&color=0E7490&center=true&vCenter=true&width=620&height=45&lines=Aeronautical+Engineer;UAV+design+and+aerodynamics;Machine+learning+for+engineering+data" alt="Aeronautical Engineer, UAV design and aerodynamics, Machine learning for engineering data">
 </picture>
 
 ### Contents
@@ -37,14 +37,16 @@
 
 ## About
 
-I am an **aeronautical engineer** trained at the Military Institute of Science & Technology (MIST), Dhaka, with applied experience in **UAV design, aerodynamics and composite-materials research**. My undergraduate work centred on recovering a crashed fixed-wing target drone — redesigning it for stability and seeing it fly again.
+I am an **aeronautical engineer**. I studied at the Military Institute of Science & Technology (MIST) in Dhaka, and I have worked on **UAV design, aerodynamics and composite materials**.
 
-I now work in **Python and MATLAB**, and I am building toward **machine learning for engineering problems**, particularly prognostics and remaining-useful-life estimation.
+For my undergraduate thesis my team took a fixed-wing target drone that had crashed, worked out why it failed, redesigned it, and flew it again.
+
+I use **Python and MATLAB**. Right now I am learning **machine learning for engineering problems**, mainly prognostics and remaining useful life estimation.
 
 ```yaml
 role:      Aeronautical Engineer
 domain:    UAV design · aerodynamics · composite materials
-building:  machine learning for engineering prognostics
+learning:  machine learning for engineering prognostics
 tools:     Python · MATLAB · Ansys Fluent · SolidWorks
 based in:  Dhaka, Bangladesh
 ```
@@ -112,7 +114,7 @@ Wind-tunnel testing · mechanical testing (tensile, flexural, hardness, impact) 
 
 ## AI and machine learning
 
-Current focus. Both repositories are worked notebooks, not tutorials copied over.
+This is what I am working on now. I wrote and ran the notebooks in both repositories myself.
 
 <table>
 <tr>
@@ -121,7 +123,7 @@ Current focus. Both repositories are worked notebooks, not tutorials copied over
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/Jewel1923/machine-learning-fundamentals"><b>machine&#8209;learning&#8209;fundamentals</b></a></td>
-<td>Exploratory data analysis · feature engineering (imputation, outliers, encoding, scaling) · linear and logistic regression implemented from scratch · scikit&#8209;learn pipelines · KNN and GridSearchCV</td>
+<td>Exploratory data analysis · feature engineering (imputation, outliers, encoding, scaling) · linear and logistic regression written from scratch · scikit&#8209;learn pipelines · KNN and GridSearchCV</td>
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/Jewel1923/python-for-ai-ml"><b>python&#8209;for&#8209;ai&#8209;ml</b></a></td>
@@ -129,7 +131,7 @@ Current focus. Both repositories are worked notebooks, not tutorials copied over
 </tr>
 </table>
 
-> **Next:** independent machine-learning projects applying these methods to engineering data.
+> **Next:** my own machine learning projects using engineering data.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
 
@@ -138,16 +140,16 @@ Current focus. Both repositories are worked notebooks, not tutorials copied over
 ## Research
 
 <details open>
-<summary><b>Undergraduate thesis — fixed-wing target drone (2022–23)</b></summary>
+<summary><b>Undergraduate thesis: fixed-wing target drone (2022-23)</b></summary>
 
 <br>
 
-Stability and performance analysis of a fixed-wing target drone (UAV) for air-defence systems. The aircraft had been lost in a test flight. We analysed the failure, modified and optimised the design, and it flew successfully in **February 2023**.
+Stability and performance analysis of a fixed-wing target drone (UAV) for air-defence systems. The aircraft had been lost in a test flight. We studied the failure, changed the design, and it flew successfully in **February 2023**.
 
 </details>
 
 <details>
-<summary><b>Research volunteer — nanoparticle-reinforced composites (2023–24)</b></summary>
+<summary><b>Research volunteer: nanoparticle-reinforced composites (2023-24)</b></summary>
 
 <br>
 
@@ -170,27 +172,27 @@ Effect of nanoparticles (ZnO₂, SiC, Al₂O₃, activated carbon) on the mechan
 | --- | --- | :---: |
 | **Fixed-wing glider (UAV)** | Conceptual, preliminary and detailed design, and fabrication | 2022 |
 | **RC plane** | Foam airframe with servos and brushless motors; flown successfully | 2021 |
-| **Line-follower robot** | Arduino UNO with obstacle detection — **Champion**, LFR Design Competition, Robolution 2019 | 2019 |
+| **Line-follower robot** | Arduino UNO with obstacle detection. **Champion**, LFR Design Competition, Robolution 2019 | 2019 |
 | **Agricultural drone** | Quadcopter on APM 2.8 for low-cost seed sowing | 2017 |
 
 </details>
 
 <details>
-<summary><b>Web — JavaScript and React</b></summary>
+<summary><b>Web: JavaScript and React</b></summary>
 
 <br>
 
 | Repository | Description | Live |
 | --- | --- | :---: |
-| [react-course-portal](https://github.com/Jewel1923/react-course-portal) | Course catalogue in React — client-side routing, hooks, data loaded at runtime | [View](https://educational-website-jewel.netlify.app) |
-| [react-developer-hiring](https://github.com/Jewel1923/react-developer-hiring) | Developer-hiring interface in React, with a hiring cart held in component state | [View](https://developer-hiring-company.netlify.app) |
-| [book-archive](https://github.com/Jewel1923/book-archive) | Book search built on the Open Library API, rendered dynamically | [View](https://jewel1923.github.io/book-archive/) |
-| [clothing-store](https://github.com/Jewel1923/clothing-store) | Storefront with a working cart, in vanilla JavaScript | [View](https://jewel1923.github.io/clothing-store/) |
+| [react-course-portal](https://github.com/Jewel1923/react-course-portal) | Course catalogue in React with client-side routing and hooks | [View](https://educational-website-jewel.netlify.app) |
+| [react-developer-hiring](https://github.com/Jewel1923/react-developer-hiring) | Developer hiring interface in React, with a cart kept in component state | [View](https://developer-hiring-company.netlify.app) |
+| [book-archive](https://github.com/Jewel1923/book-archive) | Book search using the Open Library API | [View](https://jewel1923.github.io/book-archive/) |
+| [clothing-store](https://github.com/Jewel1923/clothing-store) | Storefront with a working cart, in plain JavaScript | [View](https://jewel1923.github.io/clothing-store/) |
 
 </details>
 
 <details>
-<summary><b>Web — HTML and CSS</b></summary>
+<summary><b>Web: HTML and CSS</b></summary>
 
 <br>
 
@@ -204,7 +206,7 @@ Effect of nanoparticles (ZnO₂, SiC, Al₂O₃, activated carbon) on the mechan
 
 </details>
 
-Built in 2021 during the Programming Hero course. Kept as a record of where the coding started.
+Built in 2021 during the Programming Hero course.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B2545,100:0E7490&height=3&section=header" width="100%" alt="">
 
@@ -212,15 +214,15 @@ Built in 2021 during the Programming Hero course. Kept as a record of where the 
 
 ## Education and recognition
 
-**B.Sc. in Aeronautical Engineering** (Aerospace major) — Military Institute of Science & Technology, Dhaka · 2019–2023 · CGPA **3.57 / 4.00**
+**B.Sc. in Aeronautical Engineering** (Aerospace major), Military Institute of Science & Technology, Dhaka. 2019 to 2023. CGPA **3.57 / 4.00**
 
 <details>
 <summary><b>Leadership and awards</b></summary>
 
 <br>
 
-- **Vice President**, MIST Aeronautics & Astronautics Club — organised 10+ sessions with speakers from NASA, SpaceX, Boeing and Bangabandhu Satellite Station
-- **Department Representative**, Aeronautical Engineering, MIST (2022–23)
+- **Vice President**, MIST Aeronautics & Astronautics Club. Organised 10+ sessions with speakers from NASA, SpaceX, Boeing and Bangabandhu Satellite Station
+- **Department Representative**, Aeronautical Engineering, MIST (2022-23)
 - **2nd place**, Divisional Science Olympiad 2016, Bangladesh Academy of Sciences
 
 </details>
@@ -249,7 +251,7 @@ Built in 2021 during the Programming Hero course. Kept as a record of where the 
 
 <div align="center">
 
-Open to collaboration on **UAV and aerodynamics work**, and on **machine learning applied to engineering data**.
+I am open to work on **UAVs and aerodynamics**, and on **machine learning with engineering data**.
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nazmul-hasan-jewel/)
 
