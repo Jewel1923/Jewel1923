@@ -7,9 +7,9 @@
 </picture></a>
 
 <a href="#about"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=500&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=620&height=45&lines=Aeronautical+Engineer;UAV+Design+&+Aerodynamics;Machine+Learning+for+Aerospace+Engineering">
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=500&size=22&duration=3000&pause=800&color=0E7490&center=true&vCenter=true&width=620&height=45&lines=Aeronautical+Engineer;UAV+design+and+aerodynamics;Machine+learning+for+engineering+data">
-  <img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=500&size=22&duration=3000&pause=800&color=0E7490&center=true&vCenter=true&width=620&height=45&lines=Aeronautical+Engineer;UAV+design+and+aerodynamics;Machine+learning+for+engineering+data" alt="Aeronautical Engineer, UAV design and aerodynamics, Machine learning for engineering data">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=500&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=620&height=45&lines=Aeronautical+Engineer;UAV+Design+And+Aerodynamics;Stability+Analysis+And+Composite+Materials;Machine+Learning+For+Aerospace+Engineering;Prognostics+And+Predictive+Maintenance">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=500&size=22&duration=3000&pause=800&color=0E7490&center=true&vCenter=true&width=620&height=45&lines=Aeronautical+Engineer;UAV+Design+And+Aerodynamics;Stability+Analysis+And+Composite+Materials;Machine+Learning+For+Aerospace+Engineering;Prognostics+And+Predictive+Maintenance">
+  <img src="https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=500&size=22&duration=3000&pause=800&color=0E7490&center=true&vCenter=true&width=620&height=45&lines=Aeronautical+Engineer;UAV+Design+And+Aerodynamics;Stability+Analysis+And+Composite+Materials;Machine+Learning+For+Aerospace+Engineering;Prognostics+And+Predictive+Maintenance" alt="Aeronautical Engineer, UAV Design And Aerodynamics, Stability Analysis And Composite Materials, Machine Learning For Aerospace Engineering, Prognostics And Predictive Maintenance">
 </picture></a>
 
 <a id="contents"></a>
