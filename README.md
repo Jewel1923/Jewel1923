@@ -153,22 +153,22 @@ Where I want to take this work, bringing machine learning together with aerospac
 Nanoparticle-reinforced polymer composites. Literature review, specimen preparation and mechanical testing. Hands-on carbon and Kevlar composite fabrication by hand layup and hot-press, and dispersing nanoparticles in polymers.
 
 <a href="#experience"><img src="https://img.shields.io/badge/Engineer_Intern-4E342E?style=flat-square" alt="Engineer Intern"></a>
-<a href="#experience"><img src="https://img.shields.io/badge/Bangladesh_Air_Force_·_2022-8D6E63?style=flat-square" alt="Bangladesh Air Force, 2022"></a>
+<a href="#experience"><img src="https://img.shields.io/badge/Bangladesh_Air_Force_·_Feb_to_Apr_2022-8D6E63?style=flat-square" alt="Bangladesh Air Force, February to April 2022"></a>
 
 At 216 MROU (Maintenance, Repair and Overhauling Unit). Overhaul of Mi-series helicopters (Mi-8, Mi-17, Mi-171, Mi-171SH), and the repair, replacement and modification of unserviceable equipment. Also covered the unit's CAAB Part-145 approval, its ground safety measures, the software it uses to manage the overhaul process, and how it provides technical assistance to the Army and Navy.
 
 <a href="#experience"><img src="https://img.shields.io/badge/Industrial_Trainee-4E342E?style=flat-square" alt="Industrial Trainee"></a>
-<a href="#experience"><img src="https://img.shields.io/badge/Bangladesh_Army_Aviation_·_2019_to_2020-8D6E63?style=flat-square" alt="Bangladesh Army Aviation, 2019 to 2020"></a>
+<a href="#experience"><img src="https://img.shields.io/badge/Bangladesh_Army_Aviation_·_Dec_2019_to_Jan_2020-8D6E63?style=flat-square" alt="Bangladesh Army Aviation, December 2019 to January 2020"></a>
 
 Fixed-wing aircraft (Cessna 152, CASA C-295, Diamond DA40) and rotorcraft (Bell 206, Bell 407, Mi-171SH): components, operation, scheduled maintenance, repair and overhaul, and the documentation maintenance work requires. Presented an overview of the training with suggestions for improvement.
 
 <a href="#experience"><img src="https://img.shields.io/badge/Vice_President,_MIST_Aeronautics_and_Astronautics_Club-4E342E?style=flat-square" alt="Vice President, MIST Aeronautics and Astronautics Club"></a>
-<a href="#experience"><img src="https://img.shields.io/badge/2022_to_2023-8D6E63?style=flat-square" alt="2022 to 2023"></a>
+<a href="#experience"><img src="https://img.shields.io/badge/Feb_2022_to_Feb_2023-8D6E63?style=flat-square" alt="February 2022 to February 2023"></a>
 
 Organised 10+ online and offline sessions with speakers from NASA, SpaceX, Boeing and Bangabandhu Satellite Station. Interviewed 100+ applicants for membership and ran hands-on workshops, including building and flying an RC plane from scratch.
 
 <a href="#experience"><img src="https://img.shields.io/badge/Department_Representative,_Aeronautical_Engineering-4E342E?style=flat-square" alt="Department Representative, Aeronautical Engineering"></a>
-<a href="#experience"><img src="https://img.shields.io/badge/MIST_·_2022_to_2023-8D6E63?style=flat-square" alt="MIST, 2022 to 2023"></a>
+<a href="#experience"><img src="https://img.shields.io/badge/MIST_·_Feb_2022_to_Feb_2023-8D6E63?style=flat-square" alt="MIST, February 2022 to February 2023"></a>
 
 Link between the students and the department for the 2022 academic year. Organised the major departmental events, including Aeroday, the Freshers' Reception, the Farewell and the departmental picnic, and helped organise campus fests, concerts and inter-university competitions.
 
