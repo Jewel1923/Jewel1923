@@ -91,7 +91,7 @@ based in:  Dhaka, Bangladesh
 
 <a href="#technical-stack"><img src="https://img.shields.io/badge/Laboratory_and_manufacturing-00838F?style=flat-square" alt="Laboratory and manufacturing"></a>
 
-Wind-tunnel testing · mechanical testing (tensile, flexural, hardness, impact) · scanning electron microscopy · CNC milling · laser cutting · additive manufacturing · carbon and Kevlar composite fabrication (hand layup, hot-press) · dispersing nanoparticles in polymers
+Open-loop wind tunnel (AF 1300) with yawmeter, tachometer and digital transducer · mechanical testing on a universal testing machine (tensile, flexural, hardness, impact, flame) · scanning electron microscopy · carbon and Kevlar composite fabrication by hand layup and hydraulic hot-press · magnetic stirrer and ultrasonicator for dispersing nanoparticles · CNC milling · drill press · laser cutting · additive manufacturing
 
 <a id="ai-and-machine-learning"></a>
 
@@ -155,7 +155,7 @@ Nanoparticle-reinforced polymer composites. Literature review, specimen preparat
 <a href="#experience"><img src="https://img.shields.io/badge/Engineer_Intern-4E342E?style=flat-square" alt="Engineer Intern"></a>
 <a href="#experience"><img src="https://img.shields.io/badge/Bangladesh_Air_Force_·_2022-8D6E63?style=flat-square" alt="Bangladesh Air Force, 2022"></a>
 
-Overhaul of Mi-series helicopters (Mi-8, Mi-17, Mi-171, Mi-171SH). Observed repair, replacement and modification of unserviceable equipment, and the maintenance procedures around it.
+At 216 MROU (Maintenance, Repair and Overhauling Unit). Overhaul of Mi-series helicopters (Mi-8, Mi-17, Mi-171, Mi-171SH), and the repair, replacement and modification of unserviceable equipment. Also covered the unit's CAAB Part-145 approval, its ground safety measures, the software it uses to manage the overhaul process, and how it provides technical assistance to the Army and Navy.
 
 <a href="#experience"><img src="https://img.shields.io/badge/Industrial_Trainee-4E342E?style=flat-square" alt="Industrial Trainee"></a>
 <a href="#experience"><img src="https://img.shields.io/badge/Bangladesh_Army_Aviation_·_2019_to_2020-8D6E63?style=flat-square" alt="Bangladesh Army Aviation, 2019 to 2020"></a>
@@ -170,7 +170,11 @@ Organised 10+ online and offline sessions with speakers from NASA, SpaceX, Boein
 <a href="#experience"><img src="https://img.shields.io/badge/Department_Representative,_Aeronautical_Engineering-4E342E?style=flat-square" alt="Department Representative, Aeronautical Engineering"></a>
 <a href="#experience"><img src="https://img.shields.io/badge/MIST_·_2022_to_2023-8D6E63?style=flat-square" alt="MIST, 2022 to 2023"></a>
 
-Link between the students and the department for the 2022 academic year. Organised the major departmental events, including Aeroday, the Freshers' Reception and the Farewell.
+Link between the students and the department for the 2022 academic year. Organised the major departmental events, including Aeroday, the Freshers' Reception, the Farewell and the departmental picnic, and helped organise campus fests, concerts and inter-university competitions.
+
+<a href="#experience"><img src="https://img.shields.io/badge/Also_at_MIST-4E342E?style=flat-square" alt="Also at MIST"></a>
+
+Supervisor, MIST Robotics Club (2020 to 2021), including organising Robolution 2019. Member, MIST Literature and Cultural Club (2019 to 2023), performing in its productions and volunteering at its inter-university competition, Aunkur.
 
 <a id="projects"></a>
 
@@ -182,7 +186,8 @@ Link between the students and the department for the 2022 academic year. Organis
 | --- | --- | :---: |
 | **Fixed-wing glider (UAV)** | Conceptual, preliminary and detailed design, and fabrication | 2022 |
 | **RC plane** | Foam airframe with servos and brushless motors; flown successfully | 2021 |
-| **Line-follower robot** | Arduino UNO with obstacle detection. **Champion**, LFR Design Competition, Robolution 2019 | 2019 |
+| **Line-follower robot** | Arduino UNO with sensor-based obstacle detection. **Champion**, LFR Design Competition, Robolution 2019 | 2019 |
+| **Remote-controlled robot** | Built with a team to a fixed specification for a Botfight competition | 2019 |
 | **Agricultural drone** | Quadcopter on APM 2.8 for low-cost seed sowing | 2017 |
 
 <a href="#projects"><img src="https://img.shields.io/badge/Web:_JavaScript_and_React-455A64?style=flat-square" alt="Web projects in JavaScript and React"></a>
@@ -219,6 +224,13 @@ Built in 2021 during the Programming Hero course.
 <a href="#education-and-recognition"><img src="https://img.shields.io/badge/GPA-5.00_%2F_5.00-8D6E63?style=flat-square" alt="GPA 5.00 of 5.00"></a>
 
 **Higher Secondary Certificate**, Science group, Milestone College, Dhaka. 2016 to 2018.
+
+<a href="#education-and-recognition"><img src="https://img.shields.io/badge/Test_scores-5D4037?style=flat-square" alt="Test scores"></a>
+<a href="#education-and-recognition"><img src="https://img.shields.io/badge/GRE-310-8D6E63?style=flat-square" alt="GRE 310"></a>
+<a href="#education-and-recognition"><img src="https://img.shields.io/badge/TOEFL_iBT-93-8D6E63?style=flat-square" alt="TOEFL iBT 93"></a>
+
+**GRE General**, January 2025. Overall 310, quantitative reasoning 158, verbal reasoning 152.
+**TOEFL iBT**, April 2025. Overall 93, reading 25, listening 23, writing 23, speaking 22.
 
 <a href="#education-and-recognition"><img src="https://img.shields.io/badge/Honours_and_awards-5D4037?style=flat-square" alt="Honours and awards"></a>
 
