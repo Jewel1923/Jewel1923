@@ -174,7 +174,7 @@ Link between the students and the department for the 2022 academic year. Organis
 
 <a href="#experience"><img src="https://img.shields.io/badge/Also_at_MIST-4E342E?style=flat-square" alt="Also at MIST"></a>
 
-Supervisor, MIST Robotics Club (2020 to 2021), including organising Robolution 2019. Member, MIST Literature and Cultural Club (2019 to 2023), performing in its productions and volunteering at its inter-university competition, Aunkur.
+Executive Director (Project Supervisor), MIST Robotics Club (February 2021 to January 2022). Volunteered at and competed in the club's Robolution 2019. Member, MIST Literature and Cultural Club (2019 to 2023), performing in its productions and volunteering at its inter-university competition, Aunkur.
 
 <a id="projects"></a>
 
