@@ -141,7 +141,7 @@ Where I want to take this work, bringing machine learning together with aerospac
 <a href="#research"><img src="https://img.shields.io/badge/Volunteer_research-37474F?style=flat-square" alt="Volunteer research"></a>
 <a href="#research"><img src="https://img.shields.io/badge/2023_to_2024-6B7B85?style=flat-square" alt="2023 to 2024"></a>
 
-**Nanoparticle-reinforced carbon and Kevlar composites.** How nanoparticles (ZnO₂, SiC, Al₂O₃, activated carbon) affect the mechanical properties of carbon- and Kevlar-fibre reinforced polymer composites. I reviewed the nanotechnology literature, prepared the specimens, and tested them to compare how each nanoparticle changed performance. Tensile, flexural, hardness and impact testing, with SEM analysis of fracture surfaces.
+**Nanoparticle-reinforced carbon and Kevlar composites.** How nanoparticles (ZnO, SiC, Al₂O₃, activated carbon) affect the mechanical properties of carbon- and Kevlar-fibre reinforced polymer composites. I reviewed the nanotechnology literature, prepared the specimens, and tested them to compare how each nanoparticle changed performance. Tensile, flexural, hardness and impact testing, with SEM analysis of fracture surfaces.
 
 <a id="experience"></a>
 
