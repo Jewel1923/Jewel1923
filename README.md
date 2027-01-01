@@ -30,6 +30,7 @@
 
 <a href="https://nazmul-hasan-jewel.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio_website-0E7490?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio website"></a>
 <a href="https://www.linkedin.com/in/nazmul-hasan-jewel/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://orcid.org/0009-0006-9991-0507" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"></a>
 <a href="#about"><img src="https://img.shields.io/badge/Dhaka,_Bangladesh-00838F?style=flat-square&logo=googlemaps&logoColor=white" alt="Dhaka, Bangladesh"></a>
 <a href="#ai-and-machine-learning"><img src="https://img.shields.io/badge/Focus-Machine_Learning-00695C?style=flat-square&logo=scikitlearn&logoColor=white" alt="Focus: machine learning"></a>
 <a href="#activity"><img src="https://komarev.com/ghpvc/?username=Jewel1923&style=flat-square&color=37474F&label=Profile+views" alt="Profile views"></a>
@@ -264,6 +265,7 @@ I am open to work on **UAVs and aerodynamics**, and on **machine learning with e
 
 <a href="https://nazmul-hasan-jewel.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Visit_my_website-0E7490?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit my website"></a>
 <a href="https://www.linkedin.com/in/nazmul-hasan-jewel/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
+<a href="https://orcid.org/0009-0006-9991-0507" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/ORCID_record-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID record"></a>
 
 <a href="#contents"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0B5566,100:071A2E&height=120&section=footer">
